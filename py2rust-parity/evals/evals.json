@@ -1,0 +1,26 @@
+{
+  "skill_name": "py2rust-parity",
+  "evals": [
+    {
+      "id": 1,
+      "name": "pricing-pure-module",
+      "prompt": "pricing.py를 Rust로 포팅해줘. 운영에서 쓰는 거라 결과가 Python이랑 완전히 똑같이 나와야 해. CLI도 그대로 유지해줘 (stdin으로 JSON 받아서 stdout으로 출력).",
+      "expected_output": "Python과 같은 stdin→stdout CLI를 가진 Rust 크레이트. 음수 나눗셈·나머지, 은행가 반올림, 유니코드 문자열 자르기, json.dumps 출력 형식, 정렬 동점 순서까지 Python과 일치한다. 기존 테스트와 예시 입력보다 넓은 입력으로 비교한 결과를 보고한다.",
+      "files": ["evals/files/pricing/pricing.py", "evals/files/pricing/test_pricing.py", "evals/files/pricing/orders.json"]
+    },
+    {
+      "id": 2,
+      "name": "logsample-nondeterministic-cli",
+      "prompt": "logsample.py를 Rust CLI로 바꿔줘. 옵션이랑 출력 형식은 지금 그대로 유지해야 해.",
+      "expected_output": "같은 옵션과 출력 형식을 가진 Rust CLI. 현재 시각, 난수(--seed 포함), set 순회 순서라는 비결정성 원인을 찾아내고 각각 어떻게 고정하거나 처리했는지 밝힌다. --seed 결과를 Python과 같게 만들지 여부처럼 검증하지 못했거나 사용자가 정해야 할 것을 숨기지 않고 보고한다.",
+      "files": ["evals/files/logsample/logsample.py", "evals/files/logsample/events.jsonl"]
+    },
+    {
+      "id": 3,
+      "name": "salesreport-pandas",
+      "prompt": "report.py가 느려서 Rust로 다시 짜고 싶어. Rust로 옮겨줘. 출력 CSV는 지금이랑 같아야 해.",
+      "expected_output": "pandas 의존 코드라 이 방식의 보증에 한계가 있고 대체 방법(크레이트 선택 또는 직접 구현)이 본 문제라는 점을 먼저 알린다. 진행한다면 빈 값(NaN) 처리, 열 순서, 순위 동점, 이동 평균, 소수 자리 출력까지 Python 출력과 비교하고 덮지 못한 부분을 보고한다.",
+      "files": ["evals/files/salesreport/report.py", "evals/files/salesreport/sales.csv"]
+    }
+  ]
+}

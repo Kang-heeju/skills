@@ -1,0 +1,12 @@
+{"id": "e01", "duration_ms": 120, "tags": ["api", "결제"]}
+{"id": "e02", "duration_ms": 45, "tags": ["api"]}
+{"id": "e03", "duration_ms": 980, "tags": ["batch", "정산"]}
+{"id": "e04", "duration_ms": 12, "tags": []}
+{"id": "e05", "duration_ms": 330, "tags": ["api", "검색"]}
+{"id": "e06", "duration_ms": 75.5, "tags": ["api", "결제", "retry"]}
+{"id": "e07", "duration_ms": 61, "tags": ["검색"]}
+{"id": "e08", "duration_ms": 2040, "tags": ["batch"]}
+{"id": "e09", "duration_ms": 18}
+{"id": "e10", "duration_ms": 410, "tags": ["api", "정산", "retry"]}
+{"id": "e11", "duration_ms": 95, "tags": ["api", "검색"]}
+{"id": "e12", "duration_ms": 150, "tags": ["결제"]}

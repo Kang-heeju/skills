@@ -1,0 +1,6 @@
+[
+  {"customer": "Alice", "qty": 30, "unit_price": 10.0, "tags": ["vip", "retail"]},
+  {"customer": "Bob", "qty": 5, "unit_price": 3.5, "discount": 0.1, "tags": ["retail"]},
+  {"customer": "Alice", "qty": 14, "unit_price": 2.25, "tags": ["vip"]},
+  {"customer": "Carol", "qty": 120, "unit_price": 0.99, "discount": 0.05}
+]
